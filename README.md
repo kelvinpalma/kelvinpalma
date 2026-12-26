@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Kelvin Palma 👋
 
-<!--
-**kelvinpalma/kelvinpalma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de 8.º ciclo en la UTP, enfocado en desarrollo de software.
 
-Here are some ideas to get you started:
+## Tecnologías
+Java · Spring Boot · JSP/Servlet · PostgreSQL · MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Actualmente
+- Preparando certificaciones
+- Mejorando mis proyectos web
+
+## Contacto
+kelvinpalma.swe@gmail.com
